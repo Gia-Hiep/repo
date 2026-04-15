@@ -1,0 +1,6 @@
+#NOTE: This is a Maven Resolver internal implementation file, its format can be changed without prior notice.
+#Tue Nov 18 07:49:59 ICT 2025
+opentelemetry-semconv-1.25.0-alpha.jar>maven-central=
+opentelemetry-semconv-1.25.0-alpha.pom>maven-central=
+opentelemetry-semconv-1.25.0-alpha.jar>central=
+opentelemetry-semconv-1.25.0-alpha.pom>central=
